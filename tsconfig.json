@@ -1,5 +1,11 @@
 {
     "compilerOptions":{
-        "types": ["node"]
+        "types": ["node"],
+        "rewriteRelativeImportExtensions": true,
+        "noEmit": true,
+        "declaration": true,
+        "composite": true,
+        "emitDeclarationOnly": true,
+        "allowImportingTsExtensions": true
     }
 }
