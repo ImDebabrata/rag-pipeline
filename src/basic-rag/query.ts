@@ -2,7 +2,7 @@ import { createEmbeddings } from "./createEmbeddings.ts";
 import { retrieveChunks } from "./retrieveChunks.ts";
 import { buildContext } from "./buildContext.ts";
 import { generateResponse } from "./generateResponse.ts";
-const query = "When and where sam altman was born?";
+const query = "Who built anthropic and were co founders?";
 
 const [embedding] = await createEmbeddings([query]);
 
